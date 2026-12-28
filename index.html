@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Xspresso Lab, Auburn Hills (concept)</title>
+<meta name="claude:search" content="A concept website for The Xspresso Lab coffee shop in Auburn Hills. Visitors build a drink in an animated beaker, browse a sample menu, and check hours and directions. It has a modern coffee-laboratory look with light and dark themes.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="note">Concept design, not the official website of The Xspresso Lab</div>
+<header><nav class="wrap">
+<b>The Xspresso Lab</b>
+<a href="#build">Build a drink</a><a href="#menu">Menu</a><a href="#visit">Visit</a>
+<button id="theme" aria-label="Switch light or dark theme">◐</button>
+</nav></header>
+<main>
+<div class="wrap hero">
+<div>
+<h1>Coffee is our favorite experiment.</h1>
+<p>A family-owned coffee house on Auburn Road, always testing new flavors, combinations and seasonal creations. Pull up a seat and stay a while.</p>
+<div class="row"><a class="btn solid" href="#build">Build your drink</a><a class="btn" href="#visit">Plan a visit</a></div>
+<div id="status" role="status"><i></i><span></span></div>
+</div>
+<div id="cup">
+<div class="steam"><i></i><i></i><i></i></div>
+<div class="flask" role="img" aria-label="Your drink, shown in layers">
+<div id="l1"></div><div id="l2"></div><div id="l3"></div><div id="l4"></div>
+<span style="top:25%"></span><span style="top:50%"></span><span style="top:75%"></span>
+<b class="ice" style="top:120px;left:40px;rotate:14deg"></b><b class="ice" style="top:145px;left:130px;rotate:-20deg"></b><b class="ice" style="top:210px;left:80px;rotate:35deg"></b>
+</div>
+<h3 id="name" aria-live="polite"></h3><p id="recipe"></p>
+</div>
+</div>
+
+<section class="wrap" id="build">
+<div class="lab">
+<h2>Run your own experiment</h2>
+<div id="controls"></div>
+<div class="row">
+<button class="solid" id="random">Surprise me</button>
+<button id="save">Save as my usual</button>
+<button id="load">Load my usual</button>
+<button id="copy">Copy my order</button>
+</div>
+<p id="msg" role="status"></p>
+</div>
+</section>
+
+<section class="wrap" id="menu">
+<h2>From the lab</h2>
+<div class="row" id="tabs"></div>
+<div class="menu" id="items"></div>
+<p style="margin-top:18px;color:var(--mute)">Sample menu for this concept. Ask the counter what’s pouring today, and tell staff about any allergy before ordering.</p>
+</section>
+
+<section class="wrap visit" id="visit">
+<div>
+<h2>Come on in</h2>
+<p>3345 Auburn Rd<br>Auburn Hills, MI 48326</p>
+<p style="margin:16px 0">Free Wi-Fi, plenty of seating and wheelchair accessible.</p>
+<div class="row">
+<a class="btn solid" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=3345+Auburn+Rd,+Auburn+Hills,+MI+48326">Get directions</a>
+<a class="btn" href="tel:+12488291924">Call (248) 829-1924</a>
+</div>
+</div>
+<div><h2>Hours</h2><table id="hours"></table></div>
+</section>
+</main>
+<footer><div class="wrap">
+<h2>See the latest experiments</h2>
+<a class="btn" style="color:#f4ece6;border-color:#f4ece6" target="_blank" rel="noopener" href="https://www.instagram.com/thexspressolab/">Follow @thexspressolab</a>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
