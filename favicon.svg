@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="The Xspresso Lab">
+  <rect width="64" height="64" rx="14" fill="#F3EEE6"/>
+  <path fill="#161311" d="M22 8h20v4.2h-5.4V18.8L51.5 49.5Q54 54 49 56.5H15Q10 54 12.5 49.5L27.4 18.8V12.2H22V8z"/>
+  <circle cx="29.5" cy="40" r="4.1" fill="#F3EEE6"/>
+  <circle cx="39.5" cy="47.5" r="2.7" fill="#F3EEE6"/>
+  <circle cx="35" cy="32" r="1.9" fill="#A67C3D"/>
+</svg>
